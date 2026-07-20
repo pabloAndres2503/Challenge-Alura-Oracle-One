@@ -1,4 +1,6 @@
 from langchain_cohere import ChatCohere, CohereEmbeddings
+from langchain_cohere import ChatCohere, CohereEmbeddings
+#from langchain_community.vectorstores import Chroma
 from langchain_chroma import Chroma
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
@@ -38,11 +40,9 @@ rag_chain = (
 # 5. Función de interacción
 def preguntar(pregunta):
     try:
-        print(f"🔍 Procesando: {pregunta}\n")
+        # Eliminamos la impresión aquí para que la interfaz de chat maneje la visualización
         respuesta = rag_chain.invoke(pregunta)
-        print(f"🤖 Respuesta:\n{respuesta}")
+        return respuesta # Ahora la función devuelve la respuesta
     except Exception as e:
         print(f"❌ Error al procesar la consulta: {e}")
-
-# --- Ejecución ---
-preguntar("¿Cual es la primera linea de defensa?")
+        return "Hubo un error al procesar tu pregunta. Por favor, intenta de nuevo."
