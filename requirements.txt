@@ -1,7 +1,11 @@
-langchain
 chromadb
-langchain-community
 cohere
-openai
-python-dotenv
 pandas
+pypdf
+python-dotenv
+langchain
+langchain-chroma
+langchain-cohere
+langchain-community
+langchain-core
+langchain-text-splitters
