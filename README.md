@@ -95,6 +95,7 @@ La interfaz grafica permite escribir preguntas y recibir respuestas basadas en e
 - Si cambias la estructura de los documentos, revisa las rutas dentro de `ingest.py`.
 
 ## Despliegue en Google Cloud Platform
+La aplicación ejecuta una interfaz gráfica construida en **Tkinter** sobre un entorno de pantalla virtual en Linux, transmitida directamente al navegador web a través de **noVNC** mediante una regla de firewall personalizada.
 ![Maquina virtual que aloja la aplicacion en GCP](image.png)
 ![Aplicacion corriendo en linea](image-1.png)
 ![alt La aplicación ejecuta una interfaz gráfica construida en **Tkinter** sobre un entorno de pantalla virtual en Linux, transmitida directamente al navegador web a través de **noVNC** mediante una regla de firewall personalizada.](image-2.png)
